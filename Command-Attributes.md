@@ -3,7 +3,7 @@
 Every command consists of a few properties that define its appearance and how it can be used.
 <br>These properties are called **Attributes**.
 
-Understanding how attributes work will allow you to create commands that work as you intend them to.
+Understanding how attributes work will allow you to create objects that work as you intend them to.
 ***
 # Attributes
 Here is a list of each currently supported attribute, and how it can be used.
