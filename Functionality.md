@@ -17,7 +17,7 @@ Here is a list of each currently supported execution type, and how it can be use
     > 
     > **`{0..}`** - Player input command arguments.
 
-  - ### Example:
+  - ### Examples:
     ```
     say Hello, {0}!
     ```
