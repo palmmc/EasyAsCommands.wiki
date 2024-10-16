@@ -27,12 +27,12 @@ For editing and creating commands directly as JSON, you'll have to write everyth
 > `"permissions"` - `list[str] | string[]`
 > <br><br>
 ```json
-"helloworld": {
-    "description": "Example command.",
-    "usages": ["/helloworld <message: str> <amount: int>"],
-    "aliases": ["hello", "hi"],
-    "permissions": ["easyas.command.all"],
-}
+    "helloworld": {
+        "description": "Example command.",
+        "usages": ["/helloworld <message: str> <amount: int>"],
+        "aliases": ["hello", "hi"],
+        "permissions": ["easyas.command.all"],
+    }
 ```
 ***
 ## Executions JSON Format
