@@ -34,27 +34,43 @@ For editing and creating commands directly as JSON, you'll have to write everyth
 }
 ```
 ***
-## Function JSON Format
-```
-    "item": string,   # Item identifier.
-    "title": string,   # Display name for item.
-    "price": int,   # Price of item.
-    "value": int,   # Sell price of an item.
-    "category": string,   # Category identifier.
-    "icon": string   # Path to icon image for item.
-```
-> ### Placeholders
+## Executions JSON Format
+> The functions object contains a list of every command's executions to enact when a command is ran.
 > 
-> ### Example
-> ```json
-> {
->     "item": "minecraft:oak_log",
->     "title": "Oak Log",
->     "price": 10,
->     "value": 0,
->     "category": "blocks",
->     "icon": "textures/blocks/log_oak.png"
-> }
-> ```
+> Each function object is defined by a key, which is the name of the command. The object then contains the executions.
+> <br>`?` - For more information about executions, see the wiki page [Functionality](/palmmc/EasyAsCommands/wiki/Functionality).
+```json
+    "functions": {
+        "helloworld": [
+            "say Hello, {0} {1}!", "give \"{player}\" diamond 1"
+        ]
+    }
+```
 ***
-`?` = Optional
+## Example Configuration
+```json
+{
+    "commands": {
+        "helloworld": {
+            "description": "Example command.",
+            "usages": [
+                "/helloworld <message: str> <message2: str>"
+            ],
+            "aliases": [
+                "hello",
+                "hi"
+            ],
+            "permissions": [
+                "easyas.command.all"
+            ]
+        }
+    },
+    "functions": {
+        "helloworld": [
+            "say Hello, {0} {1}!",
+            "give \"{player}\" diamond 1"
+        ]
+    }
+}
+```
+***
