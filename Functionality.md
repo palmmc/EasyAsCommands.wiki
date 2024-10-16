@@ -19,9 +19,9 @@ Here is a list of each currently supported execution type, and how it can be use
 
   - ### Example:
     ```
-    say Hello, {0} {1}!
+    say Hello, {0}!
     ```
     ```
-    give "{player}" diamond {0}
+    give "{player}" diamond {1}
     ```
 ***
