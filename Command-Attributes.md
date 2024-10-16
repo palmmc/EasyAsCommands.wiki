@@ -1,9 +1,10 @@
+***
 # Commands
 Every command consists of a few properties that define its appearance and how it can be used.
 <br>These properties are called **Attributes**.
 
 Understanding how attributes work will allow you to create commands that work as you intend them to.
-
+***
 # Attributes
 Here is a list of each currently supported attribute, and how it can be used.
 - ## Name
@@ -41,3 +42,4 @@ Here is a list of each currently supported attribute, and how it can be used.
     > - `easyas.command.op` - Only operators can use this.
   - ### Example:
     `easyas.command.all`
+***
