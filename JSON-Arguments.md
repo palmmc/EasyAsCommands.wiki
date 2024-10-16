@@ -38,11 +38,24 @@ For editing and creating commands directly as JSON, you'll have to write everyth
 > The functions object contains a list of every command's executions to enact when a command is ran.
 > 
 > Each function object is defined by a key, which is the name of the command. The object then contains the executions.
+>
+> Each execution includes a `type` argument, for the execution type, and a `content` argument, which is the data to parse for execution.
 > <br>`?` - For more information about executions, see the wiki page [Functionality](/palmmc/EasyAsCommands/wiki/Functionality).
+>
+> ### Types:
+> `"command"` - Executes a set command as the server.
+> <br><br>
 ```json
     "functions": {
         "helloworld": [
-            "say Hello, {0} {1}!", "give \"{player}\" diamond 1"
+            {
+                "type": "command",
+                "content": "say Hello, {0}!"
+            },
+            {
+                "type": "command",
+                "content": "give \"{player}\" diamond {1}"
+            }
         ]
     }
 ```
@@ -54,7 +67,7 @@ For editing and creating commands directly as JSON, you'll have to write everyth
         "helloworld": {
             "description": "Example command.",
             "usages": [
-                "/helloworld <message: str> <message2: str>"
+                "/helloworld <message: str> <amount: int>"
             ],
             "aliases": [
                 "hello",
@@ -67,8 +80,14 @@ For editing and creating commands directly as JSON, you'll have to write everyth
     },
     "functions": {
         "helloworld": [
-            "say Hello, {0} {1}!",
-            "give \"{player}\" diamond 1"
+            {
+                "type": "command",
+                "content": "say Hello, {0}!"
+            },
+            {
+                "type": "command",
+                "content": "give \"{player}\" diamond {1}"
+            }
         ]
     }
 }
