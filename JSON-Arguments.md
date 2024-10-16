@@ -46,18 +46,16 @@ For editing and creating commands directly as JSON, you'll have to write everyth
 > `"command"` - Executes a set command as the server.
 > <br><br>
 ```json
-    "functions": {
-        "helloworld": [
-            {
-                "type": "command",
-                "content": "say Hello, {0}!"
-            },
-            {
-                "type": "command",
-                "content": "give \"{player}\" diamond {1}"
-            }
-        ]
-    }
+    "helloworld": [
+        {
+            "type": "command",
+            "content": "say Hello, {0}!"
+        },
+        {
+            "type": "command",
+            "content": "give \"{player}\" diamond {1}"
+        }
+    ]
 ```
 ***
 ## Example Configuration
