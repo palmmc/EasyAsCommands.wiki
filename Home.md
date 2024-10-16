@@ -2,4 +2,4 @@
 # Wiki
 Welcome to the **EasyAsCommands** wiki!
 
-**If you have any problems or suggestions, create an [Issue](/palmmc/OttoUpdater/issues)**.
+**If you have any problems or suggestions, create an [Issue](/palmmc/EasyAsCommands/issues)**.
