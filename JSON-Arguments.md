@@ -1,3 +1,4 @@
+***
 # JSON Arguments
 For editing and creating commands directly as JSON, you'll have to write everything out manually. Here is the documentation for how new additions should be formatted.
 
