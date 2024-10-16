@@ -38,7 +38,7 @@ Here is a list of each currently supported attribute, and how it can be used.
     > - `easyas.command.all` - All players can use this.
     > - `easyas.command.op` - Only operators can use this.
     >
-    > `?` To configure your own permissions, consider trying **[EasyAsPermissions](/palmmc/EasyAsPermissions)**.
+    > `?` - To configure your own permissions, consider trying **[EasyAsPermissions](/palmmc/EasyAsPermissions)**.
   - #### Example:
     `easyas.command.all`
 ***
