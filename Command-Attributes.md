@@ -11,14 +11,14 @@ Here is a list of each currently supported attribute, and how it can be used.
      > Defines the functional name of the command.
 
   - ### Format:
-    `str`
+    `str | string`
   - ### Example:
     `helloworld`
 - ## Description
      > Defines the command that shows in autocomplete for the command.
 
   - ### Format:
-    `str`
+    `str | string`
   - ### Example:
     `Example command.`
 - ## Usages
@@ -31,7 +31,7 @@ Here is a list of each currently supported attribute, and how it can be used.
 - ## Aliases
      > Names that can be substituted for the command.
   - ### Format:
-    `str`
+    `str | string`
   - ### Example:
     `hello`
 - ## Permissions
