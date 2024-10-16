@@ -39,7 +39,7 @@ For editing and creating commands directly as JSON, you'll have to write everyth
 > 
 > Each function object is defined by a key, which is the name of the command. The object then contains the executions.
 >
-> Each execution includes a `type` argument, for the execution type, and a `content` argument, which is the data to parse for execution.
+> Each execution includes a `type` argument (the execution type), and a `content` argument, which is the data to parse for execution.
 > <br>`?` - For more information about executions, see the wiki page [Functionality](/palmmc/EasyAsCommands/wiki/Functionality).
 >
 > ### Types:
