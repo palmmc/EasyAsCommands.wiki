@@ -16,6 +16,8 @@ Here is a list of each currently supported execution type, and how it can be use
     > **`{score:ID}`** - Player scoreboard score.
     > 
     > **`{0..}`** - Player input command arguments.
+    > 
+    > `?` - If you are using an integration, you can use the `{identifier}` of the placeholder to reference it.
 
   - ### Examples:
     ```
