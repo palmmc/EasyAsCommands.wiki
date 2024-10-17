@@ -45,6 +45,7 @@ For editing and creating commands directly as JSON, you'll have to write everyth
 >
 > ### Types:
 > `"command"` - Executes a set command as the server.
+> 
 > `?` - If you are using an integration, you can use the name of the custom type to reference it.
 > <br><br>
 ```json
